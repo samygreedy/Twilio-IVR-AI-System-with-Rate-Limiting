@@ -1,0 +1,16 @@
+tunnel: c81b9d01-3751-45df-bc19-1c40598b0266
+credentials-file: C:\Users\miles\.cloudflared\c81b9d01-3751-45df-bc19-1c40598b0266.json
+
+warp-routing:
+  enabled: false
+
+originRequest:
+  ipRules:
+    - allow: 31.10.140.225/32
+
+loglevel: debug
+
+ingress:
+  - hostname: api.milespabst.com
+    service: http://localhost:8000
+  - service: http_status:404

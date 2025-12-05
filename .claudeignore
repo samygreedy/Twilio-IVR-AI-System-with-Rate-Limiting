@@ -1,0 +1,54 @@
+# 🔒 Security & secrets
+.env
+*.env
+.env.*
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.pfx
+
+# 🗃️ Credentials and configs
+config/secrets.*
+config/keys.*
+credentials.json
+*.token
+*.creds
+*.password
+
+# 🧪 Local development and builds
+node_modules/
+dist/
+build/
+venv/
+.envrc
+__pycache__/
+*.pyc
+.DS_Store
+
+# 🧩 IDE & editor junk
+.vscode/
+.idea/
+*.iml
+
+# 🧾 Logs and temp files
+*.log
+logs/
+tmp/
+*.tmp
+*.bak
+
+# 📦 Dependency caches
+.npm/
+.cache/
+.pip/
+.yarn/
+target/
+out/
+
+# 🧍 User-specific files
+*.local
+*.user
+*.secret
+
